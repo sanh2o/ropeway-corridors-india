@@ -1,0 +1,923 @@
+{
+  "title": "Ropeway Corridors \u00b7 India",
+  "corridors": [
+    {
+      "id": "shimla",
+      "name": "Shimla \u00b7 Tara Devi \u21c4 Sanjauli",
+      "short": "Shimla Urban",
+      "state": "Himachal Pradesh",
+      "type": "Urban congestion bypass",
+      "a": {
+        "name": "Tara Devi (NH-5)",
+        "ll": [
+          31.0695,
+          77.1435
+        ]
+      },
+      "b": {
+        "name": "Sanjauli / Lakkar Bazaar",
+        "ll": [
+          31.1045,
+          77.1815
+        ]
+      },
+      "headway_min": 1.0,
+      "fare_rs": 120,
+      "fare_note": "Proposed urban commuter/tourist ropeway tariff tier",
+      "source_note": "Shimla Parvatmala / Ropeways & Rapid Transport Development Corp. HP corridor concept.",
+      "reported_road_min": 42,
+      "horiz_km": 5.31,
+      "slope_km": 5.34,
+      "elev_a_m": 1750.6,
+      "elev_b_m": 2320.2,
+      "net_rise_m": 569.6,
+      "max_elev_m": 2320.2,
+      "dem_source": "Copernicus GLO-90 (90 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 1750.6
+        },
+        {
+          "dist_km": 0.221,
+          "elev_m": 1849.4
+        },
+        {
+          "dist_km": 0.443,
+          "elev_m": 1835.2
+        },
+        {
+          "dist_km": 0.664,
+          "elev_m": 1689.6
+        },
+        {
+          "dist_km": 0.886,
+          "elev_m": 1680.5
+        },
+        {
+          "dist_km": 1.107,
+          "elev_m": 1611.1
+        },
+        {
+          "dist_km": 1.329,
+          "elev_m": 1582.7
+        },
+        {
+          "dist_km": 1.55,
+          "elev_m": 1641.8
+        },
+        {
+          "dist_km": 1.771,
+          "elev_m": 1661.3
+        },
+        {
+          "dist_km": 1.993,
+          "elev_m": 1697.2
+        },
+        {
+          "dist_km": 2.214,
+          "elev_m": 1691.0
+        },
+        {
+          "dist_km": 2.436,
+          "elev_m": 1734.1
+        },
+        {
+          "dist_km": 2.657,
+          "elev_m": 1806.7
+        },
+        {
+          "dist_km": 2.879,
+          "elev_m": 1917.2
+        },
+        {
+          "dist_km": 3.1,
+          "elev_m": 1871.2
+        },
+        {
+          "dist_km": 3.321,
+          "elev_m": 1852.2
+        },
+        {
+          "dist_km": 3.543,
+          "elev_m": 1877.2
+        },
+        {
+          "dist_km": 3.764,
+          "elev_m": 2015.9
+        },
+        {
+          "dist_km": 3.986,
+          "elev_m": 2058.0
+        },
+        {
+          "dist_km": 4.207,
+          "elev_m": 2069.5
+        },
+        {
+          "dist_km": 4.428,
+          "elev_m": 2108.0
+        },
+        {
+          "dist_km": 4.65,
+          "elev_m": 2192.4
+        },
+        {
+          "dist_km": 4.871,
+          "elev_m": 2206.4
+        },
+        {
+          "dist_km": 5.093,
+          "elev_m": 2292.9
+        },
+        {
+          "dist_km": 5.314,
+          "elev_m": 2320.2
+        }
+      ],
+      "road": {
+        "km": 25.7,
+        "osrm_min": 25.0
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 40.7,
+        "gust_max_kmh": 77.8,
+        "share_gt_55_kmh": 0.0035,
+        "share_gt_65_kmh": 0.0006,
+        "share_gt_85_kmh": 0.0,
+        "heavy_rain_share": 0.0041
+      }
+    },
+    {
+      "id": "matheran",
+      "name": "Matheran \u00b7 Neral \u21c4 Dasturi Naka",
+      "short": "Neral\u2013Matheran",
+      "state": "Maharashtra",
+      "type": "Eco-zone hill access",
+      "a": {
+        "name": "Neral Junction",
+        "ll": [
+          19.0235,
+          73.3208
+        ]
+      },
+      "b": {
+        "name": "Matheran (Dasturi Point)",
+        "ll": [
+          18.9935,
+          73.274
+        ]
+      },
+      "headway_min": 1.5,
+      "fare_rs": 180,
+      "fare_note": "Comparator: Neral\u2013Dasturi shared cab + eco-shuttle / narrow-gauge toy train",
+      "source_note": "MMRDA / Matheran eco-sensitive zone ghat climb.",
+      "reported_road_min": 35,
+      "horiz_km": 5.94,
+      "slope_km": 5.98,
+      "elev_a_m": 41.2,
+      "elev_b_m": 744.5,
+      "net_rise_m": 703.3,
+      "max_elev_m": 744.5,
+      "dem_source": "Copernicus GLO-30 (30 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 41.2
+        },
+        {
+          "dist_km": 0.248,
+          "elev_m": 45.9
+        },
+        {
+          "dist_km": 0.495,
+          "elev_m": 47.8
+        },
+        {
+          "dist_km": 0.743,
+          "elev_m": 53.7
+        },
+        {
+          "dist_km": 0.991,
+          "elev_m": 64.3
+        },
+        {
+          "dist_km": 1.238,
+          "elev_m": 80.4
+        },
+        {
+          "dist_km": 1.486,
+          "elev_m": 61.9
+        },
+        {
+          "dist_km": 1.734,
+          "elev_m": 61.3
+        },
+        {
+          "dist_km": 1.981,
+          "elev_m": 67.3
+        },
+        {
+          "dist_km": 2.229,
+          "elev_m": 91.1
+        },
+        {
+          "dist_km": 2.477,
+          "elev_m": 167.5
+        },
+        {
+          "dist_km": 2.725,
+          "elev_m": 277.8
+        },
+        {
+          "dist_km": 2.972,
+          "elev_m": 287.7
+        },
+        {
+          "dist_km": 3.22,
+          "elev_m": 302.9
+        },
+        {
+          "dist_km": 3.468,
+          "elev_m": 364.4
+        },
+        {
+          "dist_km": 3.715,
+          "elev_m": 394.1
+        },
+        {
+          "dist_km": 3.963,
+          "elev_m": 500.3
+        },
+        {
+          "dist_km": 4.211,
+          "elev_m": 613.2
+        },
+        {
+          "dist_km": 4.458,
+          "elev_m": 729.2
+        },
+        {
+          "dist_km": 4.706,
+          "elev_m": 732.9
+        },
+        {
+          "dist_km": 4.954,
+          "elev_m": 713.0
+        },
+        {
+          "dist_km": 5.201,
+          "elev_m": 618.6
+        },
+        {
+          "dist_km": 5.449,
+          "elev_m": 544.9
+        },
+        {
+          "dist_km": 5.697,
+          "elev_m": 614.2
+        },
+        {
+          "dist_km": 5.944,
+          "elev_m": 744.5
+        }
+      ],
+      "road": {
+        "km": 8.1,
+        "osrm_min": 11.7
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 49.3,
+        "gust_max_kmh": 126.0,
+        "share_gt_55_kmh": 0.0255,
+        "share_gt_65_kmh": 0.0071,
+        "share_gt_85_kmh": 0.0011,
+        "heavy_rain_share": 0.0079
+      }
+    },
+    {
+      "id": "sinhagad",
+      "name": "Pune \u00b7 Atkarwadi \u21c4 Sinhagad Fort",
+      "short": "Sinhagad Fort",
+      "state": "Maharashtra",
+      "type": "Weekend tourism & heritage ghat",
+      "a": {
+        "name": "Donje / Atkarwadi Base",
+        "ll": [
+          18.382,
+          73.766
+        ]
+      },
+      "b": {
+        "name": "Sinhagad Fort Plateau",
+        "ll": [
+          18.3663,
+          73.7559
+        ]
+      },
+      "headway_min": 1.5,
+      "fare_rs": 150,
+      "fare_note": "Comparator: ghat road toll + weekend bottleneck traffic",
+      "source_note": "Pune district Sahyadri escarpment climb (Western Ghats GLO-30 tile).",
+      "reported_road_min": 32,
+      "horiz_km": 2.05,
+      "slope_km": 2.13,
+      "elev_a_m": 729.7,
+      "elev_b_m": 1297.6,
+      "net_rise_m": 567.9,
+      "max_elev_m": 1297.6,
+      "dem_source": "Copernicus GLO-30 (30 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 729.7
+        },
+        {
+          "dist_km": 0.085,
+          "elev_m": 739.5
+        },
+        {
+          "dist_km": 0.17,
+          "elev_m": 745.1
+        },
+        {
+          "dist_km": 0.256,
+          "elev_m": 776.8
+        },
+        {
+          "dist_km": 0.341,
+          "elev_m": 812.7
+        },
+        {
+          "dist_km": 0.426,
+          "elev_m": 799.3
+        },
+        {
+          "dist_km": 0.511,
+          "elev_m": 801.8
+        },
+        {
+          "dist_km": 0.597,
+          "elev_m": 815.3
+        },
+        {
+          "dist_km": 0.682,
+          "elev_m": 792.7
+        },
+        {
+          "dist_km": 0.767,
+          "elev_m": 779.9
+        },
+        {
+          "dist_km": 0.852,
+          "elev_m": 798.1
+        },
+        {
+          "dist_km": 0.937,
+          "elev_m": 814.1
+        },
+        {
+          "dist_km": 1.023,
+          "elev_m": 849.8
+        },
+        {
+          "dist_km": 1.108,
+          "elev_m": 882.4
+        },
+        {
+          "dist_km": 1.193,
+          "elev_m": 954.5
+        },
+        {
+          "dist_km": 1.278,
+          "elev_m": 986.1
+        },
+        {
+          "dist_km": 1.364,
+          "elev_m": 1008.5
+        },
+        {
+          "dist_km": 1.449,
+          "elev_m": 1012.2
+        },
+        {
+          "dist_km": 1.534,
+          "elev_m": 1031.4
+        },
+        {
+          "dist_km": 1.619,
+          "elev_m": 1048.8
+        },
+        {
+          "dist_km": 1.704,
+          "elev_m": 1089.1
+        },
+        {
+          "dist_km": 1.79,
+          "elev_m": 1133.0
+        },
+        {
+          "dist_km": 1.875,
+          "elev_m": 1212.0
+        },
+        {
+          "dist_km": 1.96,
+          "elev_m": 1276.4
+        },
+        {
+          "dist_km": 2.045,
+          "elev_m": 1297.6
+        }
+      ],
+      "road": {
+        "km": 10.7,
+        "osrm_min": 15.1
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 48.6,
+        "gust_max_kmh": 137.5,
+        "share_gt_55_kmh": 0.0194,
+        "share_gt_65_kmh": 0.0031,
+        "share_gt_85_kmh": 0.0004,
+        "heavy_rain_share": 0.0036
+      }
+    },
+    {
+      "id": "mussoorie",
+      "name": "Dehradun \u00b7 Purkul \u21c4 Mussoorie Library",
+      "short": "Purkul\u2013Mussoorie",
+      "state": "Uttarakhand",
+      "type": "Hill-station bypass",
+      "a": {
+        "name": "Purkul Gaon (Dehradun)",
+        "ll": [
+          30.391,
+          78.0555
+        ]
+      },
+      "b": {
+        "name": "Library Chowk, Mussoorie",
+        "ll": [
+          30.4565,
+          78.0675
+        ]
+      },
+      "headway_min": 1.0,
+      "fare_rs": 250,
+      "fare_note": "Comparator: Mussoorie taxi/bus along 33 km NH-707A switchbacks",
+      "source_note": "Dehradun\u2013Mussoorie Ropeway Project (PPP alignment).",
+      "reported_road_min": 75,
+      "horiz_km": 7.37,
+      "slope_km": 7.44,
+      "elev_a_m": 857.9,
+      "elev_b_m": 1893.6,
+      "net_rise_m": 1035.7,
+      "max_elev_m": 1893.6,
+      "dem_source": "Copernicus GLO-90 (90 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 857.9
+        },
+        {
+          "dist_km": 0.307,
+          "elev_m": 879.7
+        },
+        {
+          "dist_km": 0.614,
+          "elev_m": 888.1
+        },
+        {
+          "dist_km": 0.922,
+          "elev_m": 894.4
+        },
+        {
+          "dist_km": 1.229,
+          "elev_m": 901.0
+        },
+        {
+          "dist_km": 1.536,
+          "elev_m": 891.0
+        },
+        {
+          "dist_km": 1.843,
+          "elev_m": 903.3
+        },
+        {
+          "dist_km": 2.151,
+          "elev_m": 898.0
+        },
+        {
+          "dist_km": 2.458,
+          "elev_m": 896.9
+        },
+        {
+          "dist_km": 2.765,
+          "elev_m": 905.9
+        },
+        {
+          "dist_km": 3.072,
+          "elev_m": 925.5
+        },
+        {
+          "dist_km": 3.38,
+          "elev_m": 999.1
+        },
+        {
+          "dist_km": 3.687,
+          "elev_m": 969.2
+        },
+        {
+          "dist_km": 3.994,
+          "elev_m": 1064.0
+        },
+        {
+          "dist_km": 4.301,
+          "elev_m": 1257.8
+        },
+        {
+          "dist_km": 4.608,
+          "elev_m": 1233.2
+        },
+        {
+          "dist_km": 4.916,
+          "elev_m": 1401.0
+        },
+        {
+          "dist_km": 5.223,
+          "elev_m": 1600.3
+        },
+        {
+          "dist_km": 5.53,
+          "elev_m": 1701.2
+        },
+        {
+          "dist_km": 5.837,
+          "elev_m": 1591.6
+        },
+        {
+          "dist_km": 6.145,
+          "elev_m": 1705.5
+        },
+        {
+          "dist_km": 6.452,
+          "elev_m": 1724.0
+        },
+        {
+          "dist_km": 6.759,
+          "elev_m": 1736.6
+        },
+        {
+          "dist_km": 7.066,
+          "elev_m": 1789.2
+        },
+        {
+          "dist_km": 7.374,
+          "elev_m": 1893.6
+        }
+      ],
+      "road": {
+        "km": 25.5,
+        "osrm_min": 32.1
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 34.6,
+        "gust_max_kmh": 76.7,
+        "share_gt_55_kmh": 0.0015,
+        "share_gt_65_kmh": 0.0003,
+        "share_gt_85_kmh": 0.0,
+        "heavy_rain_share": 0.006
+      }
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi \u00b7 Cantt Station \u21c4 Godowlia",
+      "short": "Varanasi Urban",
+      "state": "Uttar Pradesh",
+      "type": "Flat dense-city transit",
+      "a": {
+        "name": "Varanasi Cantt Railway Stn",
+        "ll": [
+          25.3282,
+          82.9866
+        ]
+      },
+      "b": {
+        "name": "Godowlia Chowk",
+        "ll": [
+          25.3086,
+          83.0085
+        ]
+      },
+      "headway_min": 0.75,
+      "fare_rs": 60,
+      "fare_note": "India's first urban public-transit ropeway (Kashi Ropeway) benchmark",
+      "source_note": "NHLML Kashi Ropeway urban flat-corridor alignment.",
+      "reported_road_min": 28,
+      "horiz_km": 3.1,
+      "slope_km": 3.1,
+      "elev_a_m": 79.2,
+      "elev_b_m": 86.0,
+      "net_rise_m": 6.8,
+      "max_elev_m": 86.0,
+      "dem_source": "Copernicus GLO-90 (90 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 79.2
+        },
+        {
+          "dist_km": 0.129,
+          "elev_m": 80.9
+        },
+        {
+          "dist_km": 0.258,
+          "elev_m": 82.0
+        },
+        {
+          "dist_km": 0.387,
+          "elev_m": 82.6
+        },
+        {
+          "dist_km": 0.516,
+          "elev_m": 81.2
+        },
+        {
+          "dist_km": 0.645,
+          "elev_m": 81.1
+        },
+        {
+          "dist_km": 0.774,
+          "elev_m": 81.0
+        },
+        {
+          "dist_km": 0.903,
+          "elev_m": 80.0
+        },
+        {
+          "dist_km": 1.033,
+          "elev_m": 79.6
+        },
+        {
+          "dist_km": 1.162,
+          "elev_m": 84.0
+        },
+        {
+          "dist_km": 1.291,
+          "elev_m": 84.1
+        },
+        {
+          "dist_km": 1.42,
+          "elev_m": 83.5
+        },
+        {
+          "dist_km": 1.549,
+          "elev_m": 82.1
+        },
+        {
+          "dist_km": 1.678,
+          "elev_m": 80.3
+        },
+        {
+          "dist_km": 1.807,
+          "elev_m": 82.6
+        },
+        {
+          "dist_km": 1.936,
+          "elev_m": 84.8
+        },
+        {
+          "dist_km": 2.065,
+          "elev_m": 84.6
+        },
+        {
+          "dist_km": 2.194,
+          "elev_m": 83.2
+        },
+        {
+          "dist_km": 2.323,
+          "elev_m": 83.6
+        },
+        {
+          "dist_km": 2.452,
+          "elev_m": 83.5
+        },
+        {
+          "dist_km": 2.581,
+          "elev_m": 80.8
+        },
+        {
+          "dist_km": 2.71,
+          "elev_m": 80.4
+        },
+        {
+          "dist_km": 2.84,
+          "elev_m": 84.8
+        },
+        {
+          "dist_km": 2.969,
+          "elev_m": 83.6
+        },
+        {
+          "dist_km": 3.098,
+          "elev_m": 86.0
+        }
+      ],
+      "road": {
+        "km": 5.1,
+        "osrm_min": 7.2
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 38.2,
+        "gust_max_kmh": 70.2,
+        "share_gt_55_kmh": 0.0035,
+        "share_gt_65_kmh": 0.0001,
+        "share_gt_85_kmh": 0.0,
+        "heavy_rain_share": 0.0058
+      }
+    },
+    {
+      "id": "kedarnath",
+      "name": "Kedarnath \u00b7 Sonprayag \u21c4 Kedarnath Dham",
+      "short": "Sonprayag\u2013Kedarnath",
+      "state": "Uttarakhand",
+      "type": "High-altitude pilgrimage",
+      "a": {
+        "name": "Sonprayag Base",
+        "ll": [
+          30.6315,
+          78.999
+        ]
+      },
+      "b": {
+        "name": "Kedarnath Temple Approach",
+        "ll": [
+          30.7346,
+          79.0669
+        ]
+      },
+      "headway_min": 1.5,
+      "fare_rs": 1200,
+      "fare_note": "Comparator: 16 km trek / pony / \u20b95,500\u20138,000 helicopter shuttle",
+      "source_note": "Parvatmala Sonprayag\u2013Kedarnath 3S ropeway corridor.",
+      "reported_road_min": 300,
+      "no_motor_road": true,
+      "horiz_km": 13.18,
+      "slope_km": 13.31,
+      "elev_a_m": 1697.8,
+      "elev_b_m": 3548.6,
+      "net_rise_m": 1850.8,
+      "max_elev_m": 4088.2,
+      "dem_source": "Copernicus GLO-90 (90 m)",
+      "profile": [
+        {
+          "dist_km": 0.0,
+          "elev_m": 1697.8
+        },
+        {
+          "dist_km": 0.549,
+          "elev_m": 1775.9
+        },
+        {
+          "dist_km": 1.098,
+          "elev_m": 2047.0
+        },
+        {
+          "dist_km": 1.647,
+          "elev_m": 2427.7
+        },
+        {
+          "dist_km": 2.196,
+          "elev_m": 2636.1
+        },
+        {
+          "dist_km": 2.745,
+          "elev_m": 2480.2
+        },
+        {
+          "dist_km": 3.294,
+          "elev_m": 2617.3
+        },
+        {
+          "dist_km": 3.843,
+          "elev_m": 2886.6
+        },
+        {
+          "dist_km": 4.392,
+          "elev_m": 3142.6
+        },
+        {
+          "dist_km": 4.941,
+          "elev_m": 3257.9
+        },
+        {
+          "dist_km": 5.49,
+          "elev_m": 3383.3
+        },
+        {
+          "dist_km": 6.039,
+          "elev_m": 3096.9
+        },
+        {
+          "dist_km": 6.588,
+          "elev_m": 3335.3
+        },
+        {
+          "dist_km": 7.137,
+          "elev_m": 3467.0
+        },
+        {
+          "dist_km": 7.686,
+          "elev_m": 3486.9
+        },
+        {
+          "dist_km": 8.235,
+          "elev_m": 3489.2
+        },
+        {
+          "dist_km": 8.784,
+          "elev_m": 3525.0
+        },
+        {
+          "dist_km": 9.333,
+          "elev_m": 3557.6
+        },
+        {
+          "dist_km": 9.881,
+          "elev_m": 3930.4
+        },
+        {
+          "dist_km": 10.43,
+          "elev_m": 4074.4
+        },
+        {
+          "dist_km": 10.979,
+          "elev_m": 4088.2
+        },
+        {
+          "dist_km": 11.528,
+          "elev_m": 3967.7
+        },
+        {
+          "dist_km": 12.077,
+          "elev_m": 3801.1
+        },
+        {
+          "dist_km": 12.626,
+          "elev_m": 3580.1
+        },
+        {
+          "dist_km": 13.175,
+          "elev_m": 3548.6
+        }
+      ],
+      "road": {
+        "km": 16.0,
+        "osrm_min": 300,
+        "note": "16 km pedestrian/pony trek from Gaurikund (no motor road)"
+      },
+      "wind": {
+        "years": "2020-2024",
+        "day_hours": 29232,
+        "gust_p95_kmh": 43.2,
+        "gust_max_kmh": 92.5,
+        "share_gt_55_kmh": 0.0074,
+        "share_gt_65_kmh": 0.0019,
+        "share_gt_85_kmh": 0.0002,
+        "heavy_rain_share": 0.0107
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "dem",
+      "label": "Copernicus DEM GLO-30 / GLO-90 (ESA)",
+      "detail": "25-point straight-line elevation profiles sampled directly from Copernicus GeoTIFFs."
+    },
+    {
+      "id": "osrm",
+      "label": "OSRM / OpenStreetMap (ODbL)",
+      "detail": "Road switchback distances and free-flow driving times between base and upper terminals."
+    },
+    {
+      "id": "era5",
+      "label": "ERA5 Reanalysis 2020\u20132024 via Open-Meteo (CC BY 4.0)",
+      "detail": "Hourly 10 m wind gusts and precipitation to estimate MDG vs. 3S weather-downtime hours."
+    },
+    {
+      "id": "parvatmala",
+      "label": "NHLML Parvatmala / Doppelmayr / Leitner Public Benchmarks",
+      "detail": "Monocable gondola (MDG) vs. tricable 3S speeds, cabin capacities, wind cut-offs, and Indian CapEx benchmarks."
+    }
+  ]
+}

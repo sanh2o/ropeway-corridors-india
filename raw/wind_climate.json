@@ -1,0 +1,62 @@
+{
+  "shimla": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 40.7,
+    "gust_max_kmh": 77.8,
+    "share_gt_55_kmh": 0.0035,
+    "share_gt_65_kmh": 0.0006,
+    "share_gt_85_kmh": 0.0,
+    "heavy_rain_share": 0.0041
+  },
+  "matheran": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 49.3,
+    "gust_max_kmh": 126.0,
+    "share_gt_55_kmh": 0.0255,
+    "share_gt_65_kmh": 0.0071,
+    "share_gt_85_kmh": 0.0011,
+    "heavy_rain_share": 0.0079
+  },
+  "sinhagad": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 48.6,
+    "gust_max_kmh": 137.5,
+    "share_gt_55_kmh": 0.0194,
+    "share_gt_65_kmh": 0.0031,
+    "share_gt_85_kmh": 0.0004,
+    "heavy_rain_share": 0.0036
+  },
+  "mussoorie": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 34.6,
+    "gust_max_kmh": 76.7,
+    "share_gt_55_kmh": 0.0015,
+    "share_gt_65_kmh": 0.0003,
+    "share_gt_85_kmh": 0.0,
+    "heavy_rain_share": 0.006
+  },
+  "varanasi": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 38.2,
+    "gust_max_kmh": 70.2,
+    "share_gt_55_kmh": 0.0035,
+    "share_gt_65_kmh": 0.0001,
+    "share_gt_85_kmh": 0.0,
+    "heavy_rain_share": 0.0058
+  },
+  "kedarnath": {
+    "years": "2020-2024",
+    "day_hours": 29232,
+    "gust_p95_kmh": 43.2,
+    "gust_max_kmh": 92.5,
+    "share_gt_55_kmh": 0.0074,
+    "share_gt_65_kmh": 0.0019,
+    "share_gt_85_kmh": 0.0002,
+    "heavy_rain_share": 0.0107
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ropeway Corridors · India — Gondola vs. Ghat Roads</title>
+<meta name="description" content="Where in India's hills and ghats does an electric ropeway beat widening a switchback road? Six corridors with Copernicus DEM profiles, OSRM roads, ERA5 wind downtime, and full CapEx/OpEx economics.">
+<link rel="canonical" href="https://sanh2o.github.io/ropeway-corridors-india/">
+<meta property="og:title" content="Ropeway Corridors · India — Gondola vs. Ghat Roads">
+<meta property="og:description" content="Copernicus DEM climbs, OSRM switchback detours, ERA5 wind downtime, and MDG vs 3S break-even fares across 6 Indian corridors.">
+<meta property="og:image" content="https://sanh2o.github.io/ropeway-corridors-india/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">Open study · hill &amp; urban transit · India</div>
+    <h1>When does a ropeway beat widening a ghat road?</h1>
+    <p class="thesis">On India's hill climbs, switchback roads stretch a 2–7 km straight line into a 10–33 km detour while eroding fragile slopes. We extracted <b>Copernicus 30 m/90 m DEM</b> elevation profiles, <b>OSRM road detours</b>, and <b>ERA5 wind gusts</b> across six Indian corridors to compare 10-seat gondolas, 30-seat 3S tricable systems, and mountain highway widening.</p>
+    <div class="callout">Test any corridor's headway, load factor, wind closure, or road-widening comparator in the <a href="calculator.html">calculator</a>.</div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Road-to-cable detour ratio</h3>
+        <p class="small">OSRM highway / trek distance divided by straight-line ropeway span.</p>
+        <div id="detour-chart"></div>
+      </div>
+      <div class="card">
+        <h3>Door-to-door time saved</h3>
+        <p class="small">Includes access walk/feeder and terminal boarding against congested hill road times.</p>
+        <div id="time-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Six Indian corridors</h2>
+    <div id="cards" class="grid g3"></div>
+  </section>
+
+  <section>
+    <h2>What the calculations show</h2>
+    <div id="findings" class="grid g3"></div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>

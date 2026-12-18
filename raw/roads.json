@@ -1,0 +1,27 @@
+{
+  "shimla": {
+    "km": 25.7,
+    "osrm_min": 25.0
+  },
+  "matheran": {
+    "km": 8.1,
+    "osrm_min": 11.7
+  },
+  "sinhagad": {
+    "km": 10.7,
+    "osrm_min": 15.1
+  },
+  "mussoorie": {
+    "km": 25.5,
+    "osrm_min": 32.1
+  },
+  "varanasi": {
+    "km": 5.1,
+    "osrm_min": 7.2
+  },
+  "kedarnath": {
+    "km": 16.0,
+    "osrm_min": 300,
+    "note": "16 km pedestrian/pony trek from Gaurikund (no motor road)"
+  }
+}

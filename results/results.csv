@@ -1,0 +1,13 @@
+corridor,name,system,horiz_km,net_rise_m,road_km,pphpd,pax_day,capex_cr,road_capex_cr,cost_per_pax,breakeven_fare,scenario_fare,saved_min,npv_cr,verdict
+shimla,Shimla Urban,mdg,5.31,569.6,25.7,600,8050,325.7,1156.5,170,178,120,11,-153.6,needs-support
+shimla,Shimla Urban,tri3s,5.31,569.6,25.7,1800,24164,735.5,1156.5,123,129,120,15,-69.5,close
+matheran,Neral–Matheran,mdg,5.94,703.3,8.1,400,5332,360.9,364.5,284,298,180,2,-205.8,needs-support
+matheran,Neral–Matheran,tri3s,5.94,703.3,8.1,1200,16092,815.5,364.5,204,214,180,7,-180.6,close
+sinhagad,Sinhagad Fort,mdg,2.05,567.9,10.7,400,5353,149.1,481.5,117,122,150,9,48.3,pays-its-way
+sinhagad,Sinhagad Fort,tri3s,2.05,567.9,10.7,1200,16103,334.3,481.5,84,88,150,11,328.3,pays-its-way
+mussoorie,Purkul–Mussoorie,mdg,7.37,1035.7,25.5,600,8052,441.2,1147.5,230,242,250,38,22.3,pays-its-way
+mussoorie,Purkul–Mussoorie,tri3s,7.37,1035.7,25.5,1800,24164,998.0,1147.5,167,175,250,44,595.1,pays-its-way
+varanasi,Varanasi Urban,mdg,3.1,6.8,5.1,800,10739,202.5,229.5,79,83,60,3,-80.9,close
+varanasi,Varanasi Urban,tri3s,3.1,6.8,5.1,2400,32219,455.5,229.5,57,60,60,6,2.9,pays-its-way
+kedarnath,Sonprayag–Kedarnath,mdg,13.18,1850.8,16,400,5360,764.1,,598,628,1200,246,1005.2,pays-its-way
+kedarnath,Sonprayag–Kedarnath,tri3s,13.18,1850.8,16,1200,16106,1731.8,,433,455,1200,257,3933.2,pays-its-way

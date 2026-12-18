@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator · Ropeway Corridors India</title>
+<meta name="description" content="Interactive CapEx, OpEx, break-even fare, wind downtime, and demand-curve calculator for Indian ropeway corridors.">
+<link rel="canonical" href="https://sanh2o.github.io/ropeway-corridors-india/calculator.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap calc">
+  <aside class="side card">
+    <div class="ctl"><label for="c">Corridor</label><select id="c"></select></div>
+    <div class="ctl"><label for="s">Ropeway system</label><select id="s"></select></div>
+    <div id="params"></div>
+    <button id="reset" class="btn ghost" style="width:100%;margin-top:8px">Reset defaults</button>
+  </aside>
+  <section>
+    <div class="kicker">Ropeway economics calculator</div>
+    <h1 id="title">Shimla</h1>
+    <p class="thesis" id="lede"></p>
+    <div id="kpis" class="kpis" style="margin:14px 0"></div>
+    <div class="grid g2">
+      <div class="card panel">
+        <h3>DEM terrain vs. straight cable</h3>
+        <div class="sub">Copernicus DEM ground profile beneath the direct cable span.</div>
+        <div id="dem-chart"></div>
+      </div>
+      <div class="card panel">
+        <h3>Ropeway vs. road widening CapEx</h3>
+        <div class="sub">Total project capital vs. 2-lane mountain highway widening.</div>
+        <div id="capex-chart"></div>
+      </div>
+    </div>
+    <div class="card panel" style="margin-top:16px">
+      <h3>Break-even fare vs. daily ridership</h3>
+      <div class="sub">Economies of utilization across 1,000 to 40,000 passengers/day.</div>
+      <div id="demand-chart"></div>
+    </div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/calc.js"></script>
+</body>
+</html>

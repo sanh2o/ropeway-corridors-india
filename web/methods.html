@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods &amp; Sources · Ropeway Corridors India</title>
+<meta name="description" content="Engineering equations, Copernicus DEM extraction, ERA5 wind downtime, and primary sources for Ropeway Corridors India.">
+<link rel="canonical" href="https://sanh2o.github.io/ropeway-corridors-india/methods.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap doc">
+  <section class="hero">
+    <div class="kicker">Methods &amp; sources</div>
+    <h1>Equations &amp; parameter provenance</h1>
+    <p class="thesis">All corridor physics and financial results are computed in the browser from <code>web/js/model.js</code> and <code>web/data/corridors.json</code>.</p>
+  </section>
+  <h2>Core equations</h2>
+  <div class="eq">P_gravity  = (M_imbalance · g · climb_rate) / η_drive
+P_total    = P_gravity + 18 kW/km · L_slope + 1.2 kW · N_cabins
+CapEx      = L_slope · capex_per_km + terminal_capex
+CRF        = r(1+r)^T / ((1+r)^T − 1)
+Fare_BE    = (CapEx·CRF + OpEx_fixed + E_yr·tariff) / Pax_yr × (1 + GST)</div>
+  <h2>Ropeway system classes</h2>
+  <div class="tbl"><table><thead><tr><th>System</th><th class="n">Seats</th><th class="n">Speed</th><th class="n">Wind limit</th><th class="n">CapEx benchmark</th><th>Basis</th></tr></thead><tbody id="sys-rows"></tbody></table></div>
+  <h2>Model parameters</h2>
+  <div class="tbl"><table><thead><tr><th>Key</th><th>Parameter</th><th class="n">Default</th><th class="n">Range</th><th>Kind</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
+  <h2>Primary sources</h2>
+  <div class="tbl"><table><thead><tr><th>Source</th><th>Coverage</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/methods.js"></script>
+</body>
+</html>
